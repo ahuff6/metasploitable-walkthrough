@@ -120,4 +120,3 @@ nmap · netcat · John the Ripper · rockyou.txt · VirtualBox
 - [Metasploitable 2 (Rapid7)](https://docs.rapid7.com/metasploit/metasploitable-2/)
 - [CVE-2011-2523 — vsftpd 2.3.4 backdoor](https://nvd.nist.gov/vuln/detail/CVE-2011-2523)
 
-![nmap scan]
